@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ремоторизация грузовиков на метан</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container hero__content">
+        <div class="hero__left">
+          <p class="hero__label">Для владельцев автопарков</p>
+          <h1>Ремоторизация грузовых автомобилей на метан</h1>
+          <p class="hero__subtitle">
+            Снизьте затраты на топливо до 40% и окупите переоборудование без простоя бизнеса.
+          </p>
+
+          <ul class="benefits">
+            <li>Экономия на топливе с первого месяца эксплуатации</li>
+            <li>Снижение издержек автопарка и рост маржинальности рейсов</li>
+            <li>Комплексный проект: аудит, переоборудование, документы</li>
+          </ul>
+
+          <a class="btn" href="#application-form">Оставить заявку</a>
+        </div>
+
+        <aside class="savings-card" aria-label="Калькулятор экономии">
+          <h2>Расчёт экономии</h2>
+          <p class="card-note">Оцените выгоду для одного грузовика в месяц</p>
+
+          <label for="diesel-cost">Расходы на дизель, ₽/мес</label>
+          <input id="diesel-cost" type="number" min="0" step="1000" value="350000" />
+
+          <label for="saving-percent">Экономия на метане, %</label>
+          <input id="saving-percent" type="number" min="0" max="70" step="1" value="40" />
+
+          <div class="result" id="saving-result">Потенциальная экономия: 140 000 ₽/мес</div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="application" id="application-form">
+        <div class="container">
+          <h2>Форма заявки</h2>
+          <p>Оставьте контакт — мы подготовим расчёт для вашего автопарка.</p>
+          <form>
+            <input type="text" placeholder="Ваше имя" required />
+            <input type="tel" placeholder="Телефон" required />
+            <button type="submit" class="btn">Отправить заявку</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
